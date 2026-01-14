@@ -2,7 +2,7 @@ The key is your ability to open, edit and run jupyter notebooks. Thonny is an ID
 
 # Existing Python Installations
 
-If you have thonny, you should first remove it, from the app management menu. If you run and like VSCode, scroll below.
+If you have thonny, you should first remove it, from the app management menu. If you run and like VSCode, scroll below. In general, if you are not using python regularly, it is recommended to uninstall your existing python environment and restart
 # Miniforge/Miniconda
 
 ## Windows Users (copied from [miniforge](https://github.com/conda-forge/miniforge?tab=readme-ov-file))

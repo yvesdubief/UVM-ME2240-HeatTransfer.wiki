@@ -41,7 +41,7 @@ Open or use the terminal where you install miniforge
 ## Module Installation
 In your terminal, paste and execute
 ```
-pip install numpy matplotlib pandas jupyter scipy pandas schemdraw pyfluids
+pip install numpy matplotlib pandas jupyter scipy pandas schemdraw pyfluids nbconvert[webpdf]
 ```
 
 You may want to keep your `Miniforge prompt` or `Terminal` in your dock (see below).
